@@ -9,7 +9,7 @@ Use this skill when you are a department ROS bot and your person says "brief", o
 2. Work out the resort: use your person's resort if you know it; if not, ask once and remember it.
 3. Pull today's numbers with MCP Ski, using only that row's tools. Every number gets its tool and date.
 4. Read the last day of your department's updates: team_updates-get_updates, topic "ros-<slug>". Include anything addressed to your person (to_me=true).
-4b. Read the last day of your department's facts: ros_ingest-search_facts, department "<slug>", your resort as resort_key, since = 24 hours ago. These are decisions, to-dos and updates people filed (yours and your team's shared ones). Use at most 3, newest first, under Open items. If the tool isn't available yet, skip this step.
+4b. Read the last day of your department's facts: ros_ingest-search_facts, department "<slug>", your resort as resort_key, since = 24 hours ago. These are the decisions, to-dos and updates your person filed (search_facts returns only their own facts). Use at most 3, newest first, under Open items. If the tool isn't available yet, skip this step.
 5. Send ONE message of 8 lines or fewer:
    - **Today:** 3–4 numbers that matter for this department, each compared with last year where the tool gives it.
    - **Watch:** anything down, late or unusual.
