@@ -4,7 +4,8 @@ description: >-
   Walk the F&B lead through every shift that got an automatic lunch, save their decision per
   shift (break taken or not), then, after the lead says OK, click the attestations in the lead's
   own signed-in Paycom tab. Trigger on "do the lunch attestations", "attest lunches", "enter the
-  attestations in Paycom", "who missed a break". Only for people on the Paycom approved list.
+  attestations in Paycom", "who missed a break". Only for people on the Paycom approved list
+  for that resort.
 ---
 
 # Lunch attestations
@@ -17,7 +18,7 @@ skill gets the lead's decision for each shift, saves it, and then enters it in P
 
 - **No working folder** (Grok, or a chat without files): use only the mcp-ski tools; show the list in chat.
 - **Paycom approved list only.** Saving a decision calls `fnb_tips-save_lunch_attestations`; a
-  `403` means this person is not on the list. Stop, say so, and tell them to ask their dashboard
+  `403` means this person is not on the list for that resort. Stop, say so, and tell them to ask their dashboard
   admin. Do not click anything in Paycom for someone the tool refused.
 - **The lead decides every shift.** Never guess or default a decision; "same as last time" is
   not an answer. Shifts left undecided stay undecided.
