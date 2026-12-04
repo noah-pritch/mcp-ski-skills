@@ -18,6 +18,11 @@ or the DMR is wrong. This skill finds those shifts so nobody hunts for them.
 - Team rules: Hard stops; Stay in your lane; People decide the big calls; Ground every claim; Remove friction; Make lives easier, never surveil; Finding information and connecting tools
 - Flywheel: Cost
 - Values: Freedom and Happiness: nobody hunts timecards for missed lunches; Purpose: staff are paid for breaks they could not take, and the DMR is right.
+- **Who worked = Paycom punches** (the actual timecards), never the schedule, so subs and
+  no-shows are already right. Take people only from the tool's `staff` (or `people`) rows.
+- **Pin the dates.** Every row you use must carry a date inside the dates you named. Drop any
+  other row and say how many you dropped. Name the dates in your first line.
+- EE# is Paycom's `employee_code` on each row; no other lookup is needed.
 - **No working folder** (Grok, or a chat without files): skip every file, script and settings-file step and use only the mcp-ski tools; show the result in chat, or as a Grok Page or Google Sheet when the lead asks.
 - Read only. Do not open or click in Paycom. Attesting is the `lunch-attestations` skill where it is installed, for
   people on the Paycom approved list.
