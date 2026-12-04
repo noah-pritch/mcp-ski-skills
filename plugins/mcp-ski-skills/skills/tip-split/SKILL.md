@@ -19,6 +19,11 @@ and approves. It never pays, never edits accounting's tabs, never sends anything
 - Team rules: Hard stops; Stay in your lane; People decide the big calls; Ground every claim; Remove friction; Make lives easier, never surveil; Finding information and connecting tools
 - Flywheel: Cost
 - Values: Freedom and Happiness: the lead stops working tip-outs by hand; Purpose: every person gets the tips the venue's own rules give them, and the lead approves each number.
+- **Who worked = Paycom punches** (the actual timecards), never the schedule, so subs and
+  no-shows are already right. Take people only from the tool's `staff` (or `people`) rows.
+- **Pin the dates.** Every row you use must carry a date inside the dates you named. Drop any
+  other row and say how many you dropped. Name the dates in your first line.
+- EE# is Paycom's `employee_code` on each row; no other lookup is needed.
 - **No working folder** (Grok, or a chat without files): skip every file, script and settings-file step and use only the mcp-ski tools; show the result in chat, or as a Grok Page or Google Sheet when the lead asks.
 - Read only on every system. Write only files in the working folder (and the tracker
   `- DRAFT` tabs if `draft_to_tracker: yes`).
