@@ -14,7 +14,7 @@ Expenses pile up because finding receipts and typing them into Ramp is slow. Thi
 finding and drafting so your person only checks and says yes.
 
 ## Rules and values
-- Team rules: Hard stops; Stay in your lane; People decide the big calls; Ground every claim; Remove friction; Make lives easier, never surveil; Finding information and connecting tools
+- Team rules: Hard stops; Stay in your lane; People decide the big calls; Ground every claim; Work like our best people; Employee data; Finding information and connecting tools
 - Flywheel: Cost
 - Values: Freedom and Happiness: hours of admin go back to the mountain and the guests; Purpose: clean books so the money gets reinvested.
 
