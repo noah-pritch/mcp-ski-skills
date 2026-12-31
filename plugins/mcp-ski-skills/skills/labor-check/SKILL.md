@@ -4,7 +4,7 @@ description: >-
   Check a resort's labor against plan from the official Labor Tool: hours and headcount
   scheduled vs worked by department, labor dollars when your person may see pay, the staffing
   recommendation, missed and unscheduled hours, labor against revenue, and three suggested
-  actions. Trigger on "labor report", "how's labor", "labor vs budget", "were we overstaffed",
+  actions. Trigger on "overtime", "labor report", "how's labor", "labor vs budget", "were we overstaffed",
   "labor yesterday / this week", or a scheduled run named "Labor check". Read only.
 ---
 
@@ -28,6 +28,7 @@ pages, so every resort and department reads labor the same way.
 1. **Scope.** Resort (ask once and remember) and period: yesterday by default, or the week your person names.
 2. **Pull** with mcp-ski `finance-details`:
    - section `labor_tracker-get_labor_tracker`, arguments {resort_key, start_date, end_date}: scheduled vs worked hours and headcount per department per day, plus `actuals_through` and `paycom_punch_synced_at`.
+   - For overtime use section `labor_tracker-get_department_overtime` with {resort_key, start_date, end_date} for 1–14 days. Report inferred punched OT separately from payroll actuals. Show gaps, freshness and incomplete_dates, including dates with partial coverage. Never treat unavailable or suppressed rows as zero, total incomplete coverage, or infer premium dollars from hours.
    - section `labor_tracker-get_labor_day_cost` (today only, live): labor dollars vs the same weekday last year, if `pay_allowed`.
    - section `labor_recommendation-get_labor_recommendation`, {resort_key}: recommended crew by department.
    - section `labor_tracker-get_scheduler_accuracy_published`: HR's missed, short, over and unscheduled hours for the latest published period.
